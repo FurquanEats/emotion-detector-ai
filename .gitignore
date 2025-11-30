@@ -1,0 +1,9 @@
+tfenv/
+__pycache__/
+*.pyc
+data/fer2013/*.jpg
+data/fer2013/*.png
+data/fer2013/*.jpeg
+data/fer2013/*.csv
+*.zip
+.DS_Store

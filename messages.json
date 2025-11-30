@@ -1,0 +1,30 @@
+{
+  "angry": [
+    "Take a breath. You're stronger than this moment — let's channel that energy into something productive.",
+    "Anger is fuel. Use it to build, not break. Small steps now will bring progress."
+  ],
+  "disgust": [
+    "It's okay to feel repulsed — your boundaries matter. Focus on what you can control and let go of the rest.",
+    "That feeling tells you something important. Take a step away, then come back with a clear head."
+  ],
+  "fear": [
+    "Courage is feeling fear and moving forward anyway. One small action can change everything.",
+    "You’re allowed to be afraid. Pick one tiny thing to do now — then another. Momentum grows fast."
+  ],
+  "happy": [
+    "Keep this light inside you — share it, celebrate it, and use it to inspire someone else today.",
+    "This is your win — savor it. Use this energy to tackle something that scares you a little."
+  ],
+  "sad": [
+    "You’re allowed to feel tired. Be kind to yourself — what would a good friend say to you now?",
+    "Small comforts matter. Drink some water, take 5 deep breaths, and remember: storms pass."
+  ],
+  "surprise": [
+    "Surprise is a doorway to curiosity. Explore what’s new — it might lead to something great.",
+    "That unexpected moment could be an opportunity. Lean in, learn, and adapt."
+  ],
+  "neutral": [
+    "A steady state is a great base for big moves. What’s one small thing you can do to make today better?",
+    "Neutral is a reset — use it to plan one positive step."
+  ]
+}
